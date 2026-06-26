@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karies Gigi: Panduan Lengkap - Sabian Ahmad</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .glass-header {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f8fafc;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        .toc-link.active {
+            color: #0ea5e9;
+            font-weight: 600;
+            border-left-color: #0ea5e9;
+            background-color: #f0f9ff;
+        }
+
+        .content-section p {
+            margin-bottom: 1.25rem;
+            line-height: 1.8;
+            color: #334155;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 selection:bg-primary-100 selection:text-primary-900">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-header transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <i class="ph-fill ph-tooth text-2xl text-primary-600"></i>
+                    <span class="font-serif font-bold text-xl tracking-tight text-slate-900">Sabian Ahmad</span>
+                </div>
+                <div class="hidden md:flex items-center gap-4 text-sm font-medium text-slate-600">
+                    <span class="bg-primary-50 text-primary-700 px-3 py-1 rounded-full text-xs font-semibold border border-primary-100">Official Website</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-16 lg:pt-40 lg:pb-24 bg-white border-b border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-slate-900 leading-tight mb-6">
+                Mengenal Karies Gigi:<br>
+                <span class="text-primary-600">Musuh Tersembunyi Senyum Manismu</span>
+            </h1>
+            <p class="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
+                Buku panduan komprehensif tentang penyebab, gejala, dampak, hingga cara pencegahan dan penanganan karies gigi yang sering disepelekan masyarakat.
+            </p>
+            <div class="flex items-center justify-center gap-3">
+                <div class="w-12 h-12 bg-primary-100 text-primary-700 rounded-full flex items-center justify-center font-bold text-xl">
+                    SA
+                </div>
+                <div class="text-left">
+                    <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Penulis & Pemilik</p>
+                    <p class="text-base font-bold text-slate-900">Sabian Ahmad</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col lg:flex-row gap-8 lg:gap-12 items-start relative">
+        
+        <!-- Sidebar Navigation (Table of Contents) -->
+        <aside class="w-full lg:w-1/4 lg:sticky lg:top-24 bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+            <h3 class="font-serif font-bold text-slate-900 mb-4 text-lg border-b border-slate-100 pb-2">Daftar Isi</h3>
+            <nav class="space-y-1 flex flex-col text-sm" id="toc">
+                <a href="#bab1" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 1: Mengenal Karies Gigi</a>
+                <a href="#bab2" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 2: Penyebab Terjadinya</a>
+                <a href="#bab3" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 3: Tanda & Gejala</a>
+                <a href="#bab4" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 4: Dampak Karies</a>
+                <a href="#bab5" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 5: Cara Mencegah</a>
+                <a href="#bab6" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 6: Penanganan & Pengobatan</a>
+                <a href="#bab7" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 7: Peran Lingkungan</a>
+                <a href="#bab8" class="toc-link block px-4 py-2 text-slate-600 rounded-r-lg border-l-2 border-transparent hover:bg-slate-50 transition-all">BAB 8: Penutup</a>
+            </nav>
+        </aside>
+
+        <!-- Main Article Content -->
+        <article class="w-full lg:w-3/4 bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-10 content-section">
+            
+            <!-- BAB 1 -->
+            <section id="bab1" class="mb-16 scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-primary-100 text-primary-700 p-2 rounded-lg"><i class="ph ph-book-open text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 1 — Mengenal Karies Gigi</h2>
+                </div>
+                
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">1.1 Apa Itu Karies Gigi</h3>
+                <p>Karies gigi merupakan salah satu penyakit pada rongga mulut yang paling sering terjadi di masyarakat. Karies adalah kerusakan pada jaringan keras gigi yang meliputi enamel, dentin, hingga sementum akibat aktivitas bakteri di dalam mulut. Bakteri tersebut memanfaatkan sisa makanan, terutama makanan yang mengandung gula, kemudian menghasilkan asam yang dapat merusak lapisan gigi secara perlahan (Kidd & Fejerskov, 2016).</p>
+                <p>Pada tahap awal, karies biasanya ditandai dengan munculnya bercak putih pada permukaan gigi akibat hilangnya mineral pada enamel gigi. Jika tidak segera ditangani, kerusakan akan berkembang menjadi lubang kecil dan semakin lama semakin membesar hingga mencapai bagian dalam gigi. Ketika karies sudah mencapai saraf gigi, penderita dapat mengalami rasa nyeri yang sangat mengganggu aktivitas sehari-hari (Tarigan, 2013).</p>
+                <p>Karies gigi tidak terjadi secara tiba-tiba, melainkan melalui proses yang berlangsung dalam waktu lama. Faktor utama yang menyebabkan karies antara lain kebersihan gigi yang kurang terjaga, konsumsi makanan manis yang berlebihan, serta kurangnya kesadaran untuk menjaga kesehatan mulut. Kebiasaan sederhana seperti jarang menyikat gigi dapat meningkatkan risiko terjadinya kerusakan gigi (WHO, 2023).</p>
+                <p>Penyakit karies dapat dialami oleh siapa saja tanpa memandang usia. Anak-anak, remaja, orang dewasa, bahkan lansia memiliki risiko yang sama apabila tidak menjaga kebersihan gigi dengan baik. Oleh karena itu, penting bagi setiap orang untuk memahami apa itu karies gigi agar dapat melakukan pencegahan sejak dini (Kemenkes RI, 2022).</p>
+                <p>Selain menyebabkan rasa sakit, karies juga dapat memengaruhi kesehatan tubuh secara keseluruhan. Infeksi pada gigi yang tidak segera ditangani dapat menyebar ke jaringan lain dan menyebabkan gangguan kesehatan yang lebih serius. Hal ini menunjukkan bahwa kesehatan gigi memiliki hubungan erat dengan kesehatan tubuh secara umum (Sriyono, 2015).</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">1.2 Mengapa Karies Sering Dianggap Sepele</h3>
+                <p>Karies gigi sering dianggap sebagai masalah kecil oleh sebagian masyarakat. Banyak orang berpikir bahwa gigi berlubang bukanlah penyakit yang berbahaya karena tidak langsung mengancam nyawa. Akibatnya, banyak penderita yang menunda pengobatan hingga kondisi gigi menjadi semakin parah (Sriyono, 2015).</p>
+                <p>Pada tahap awal, karies biasanya hanya menimbulkan gejala ringan seperti rasa ngilu atau muncul bercak kecil pada gigi. Karena rasa sakitnya belum terlalu terasa, banyak orang memilih untuk mengabaikannya. Padahal, kerusakan kecil yang dibiarkan terus-menerus dapat berkembang menjadi lubang besar dan menyebabkan infeksi serius (Alodokter, 2024).</p>
+                <p>Kurangnya kesadaran masyarakat terhadap pentingnya kesehatan gigi juga menjadi salah satu alasan mengapa karies sering disepelekan. Sebagian orang lebih memperhatikan kesehatan tubuh dibandingkan kesehatan gigi dan mulut. Padahal, kesehatan mulut memiliki hubungan erat dengan kesehatan tubuh secara keseluruhan (WHO, 2023).</p>
+                <p>Di kalangan remaja, masalah karies sering dianggap hanya berkaitan dengan penampilan. Banyak remaja baru merasa terganggu ketika gigi mulai berubah warna, berlubang besar, atau menyebabkan bau mulut. Padahal, proses kerusakan gigi sebenarnya sudah dimulai sejak lama sebelum gejala tersebut muncul (Hello Sehat, 2024).</p>
+                <p>Selain itu, rasa takut untuk pergi ke dokter gigi juga membuat sebagian orang memilih membiarkan kondisi giginya. Banyak masyarakat masih menganggap perawatan gigi sebagai sesuatu yang menakutkan dan mahal sehingga memilih menunda pemeriksaan hingga rasa sakit menjadi sangat parah (Halodoc, 2024).</p>
+                <p>Kurangnya edukasi mengenai kesehatan gigi di lingkungan keluarga maupun sekolah juga memengaruhi rendahnya kesadaran masyarakat terhadap bahaya karies. Tidak semua orang memahami bahwa menjaga kesehatan gigi merupakan investasi penting untuk kesehatan di masa depan (Putri, Herijulianti, & Nurjannah, 2018).</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">1.3 Fakta Karies Gigi di Indonesia</h3>
+                <p>Karies gigi masih menjadi salah satu masalah kesehatan terbesar di Indonesia. Tingginya jumlah penderita karies menunjukkan bahwa kesadaran masyarakat terhadap kesehatan gigi masih perlu ditingkatkan. Banyak masyarakat belum terbiasa menjaga kebersihan gigi dengan baik serta jarang melakukan pemeriksaan gigi secara rutin (Kemenkes RI, 2022).</p>
+                <p>Konsumsi makanan dan minuman manis yang tinggi menjadi salah satu faktor utama meningkatnya kasus karies di Indonesia. Minuman seperti teh manis, kopi susu, soda, serta makanan ringan tinggi gula sangat mudah ditemukan dan sering dikonsumsi oleh masyarakat, terutama remaja dan anak muda (WHO, 2023).</p>
+                <p>Selain itu, masih banyak masyarakat yang hanya menyikat gigi sekali sehari atau bahkan tidak menyikat gigi sebelum tidur. Padahal, malam hari merupakan waktu yang sangat berisiko bagi pertumbuhan bakteri karena produksi air liur berkurang saat tidur (Tarigan, 2013).</p>
+                <p>Karies gigi juga dapat memengaruhi produktivitas seseorang. Anak-anak yang mengalami sakit gigi sering kesulitan berkonsentrasi saat belajar di sekolah. Rasa sakit yang terus-menerus membuat mereka sulit fokus dan tidak nyaman mengikuti kegiatan belajar (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Di beberapa daerah, akses terhadap pelayanan kesehatan gigi juga masih terbatas sehingga masyarakat sulit mendapatkan pemeriksaan dan pengobatan yang memadai. Kondisi ini menyebabkan banyak kasus karies tidak tertangani dengan baik hingga menimbulkan komplikasi yang lebih serius (Sriyono, 2015).</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">1.4 Siapa Saja yang Bisa Mengalami Karies</h3>
+                <p>Karies gigi dapat dialami oleh semua kelompok usia. Anak-anak menjadi kelompok yang cukup rentan mengalami karies karena sering mengonsumsi makanan manis dan belum memahami cara menjaga kebersihan gigi dengan baik (Tarigan, 2013).</p>
+                <p>Pada usia remaja, risiko karies juga meningkat akibat pola hidup yang kurang sehat. Kebiasaan mengonsumsi minuman kekinian seperti boba, soda, kopi susu, dan makanan cepat saji dapat meningkatkan jumlah gula di dalam mulut sehingga mempercepat proses kerusakan gigi (Hello Sehat, 2024).</p>
+                <p>Orang dewasa juga tidak terlepas dari risiko karies. Kesibukan pekerjaan sering membuat sebagian orang kurang memperhatikan kesehatan gigi dan jarang memeriksakan diri ke dokter gigi. Selain itu, kebiasaan merokok dan konsumsi kopi berlebihan juga dapat memengaruhi kesehatan gigi dan mulut (WHO, 2023).</p>
+                <p>Pada lansia, risiko karies dapat meningkat akibat kondisi gusi yang mulai menurun serta berkurangnya produksi air liur. Air liur memiliki fungsi penting untuk membantu membersihkan sisa makanan dan melindungi gigi dari asam yang dihasilkan bakteri (Kidd & Fejerskov, 2016).</p>
+                <p>Orang yang menggunakan kawat gigi atau behel juga memiliki risiko lebih tinggi mengalami karies apabila tidak menjaga kebersihan mulut dengan baik. Sisa makanan lebih mudah tersangkut di sela-sela kawat sehingga bakteri dapat berkembang lebih cepat (Halodoc, 2024).</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">1.5 Dampak Karies terhadap Kehidupan Sehari-hari</h3>
+                <p>Karies gigi dapat memberikan dampak besar terhadap kehidupan sehari-hari seseorang. Pada tahap awal, penderita biasanya hanya merasakan ngilu ringan saat mengonsumsi makanan manis, panas, atau dingin. Namun, jika tidak segera ditangani, rasa sakit dapat menjadi semakin parah dan mengganggu aktivitas sehari-hari (Alodokter, 2024).</p>
+                <p>Rasa nyeri akibat karies dapat menyebabkan seseorang kesulitan makan dan mengunyah makanan. Akibatnya, nafsu makan menurun dan asupan nutrisi tubuh menjadi terganggu. Dalam jangka panjang, kondisi ini dapat memengaruhi kesehatan tubuh secara keseluruhan (WHO, 2023).</p>
+                <p>Selain rasa sakit, karies juga dapat menyebabkan bau mulut dan perubahan warna pada gigi. Kondisi tersebut sering membuat seseorang merasa malu ketika berbicara atau tersenyum di depan orang lain. Banyak remaja menjadi kurang percaya diri akibat kondisi gigi yang rusak (Sriyono, 2015).</p>
+                <p>Bagi pelajar, sakit gigi dapat mengurangi konsentrasi saat belajar. Rasa sakit yang terus-menerus membuat siswa sulit fokus menerima pelajaran dan mengikuti aktivitas sekolah. Bahkan, beberapa siswa harus izin tidak masuk sekolah karena mengalami sakit gigi yang parah (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Karies yang tidak ditangani juga dapat menyebabkan infeksi serius pada gigi dan gusi. Dalam kondisi tertentu, gigi yang rusak parah bahkan harus dicabut sehingga mengganggu fungsi mengunyah makanan dan memengaruhi penampilan seseorang (Kemenkes RI, 2022).</p>
+                <p>Oleh karena itu, menjaga kesehatan gigi sangat penting untuk mendukung kesehatan tubuh, kenyamanan hidup, serta rasa percaya diri seseorang dalam kehidupan sehari-hari.</p>
+            </section>
+
+            <hr class="border-slate-200 mb-16">
+
+            <!-- BAB 2 -->
+            <section id="bab2" class="mb-16 scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-red-100 text-red-600 p-2 rounded-lg"><i class="ph ph-bug text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 2 — Penyebab Terjadinya Karies</h2>
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">2.1 Bakteri dalam Mulut</h3>
+                <p>Mulut manusia merupakan tempat hidup berbagai jenis bakteri. Sebagian bakteri memiliki peran baik dalam menjaga keseimbangan di dalam rongga mulut, tetapi ada juga bakteri yang dapat menyebabkan kerusakan gigi. Salah satu bakteri utama penyebab karies adalah Streptococcus mutans. Bakteri ini memanfaatkan sisa makanan yang menempel pada gigi, terutama makanan yang mengandung gula, lalu mengubahnya menjadi asam yang dapat merusak lapisan enamel gigi (Kidd & Fejerskov, 2016).</p>
+                <p>Ketika seseorang mengonsumsi makanan manis, bakteri di dalam mulut akan memproses gula tersebut dan menghasilkan zat asam. Asam inilah yang perlahan-lahan mengikis mineral pada enamel gigi. Jika proses ini terjadi terus-menerus tanpa dibersihkan dengan baik, maka enamel akan melemah dan terbentuklah lubang pada gigi (WHO, 2023).</p>
+                <p>Selain menyebabkan karies, bakteri di dalam mulut juga dapat membentuk plak gigi. Plak merupakan lapisan lengket berwarna bening atau kekuningan yang menempel pada permukaan gigi akibat penumpukan bakteri dan sisa makanan. Apabila plak tidak dibersihkan secara rutin, maka bakteri akan berkembang lebih banyak dan mempercepat kerusakan gigi (Tarigan, 2013).</p>
+                <p>Kondisi mulut yang kotor menjadi tempat yang ideal bagi bakteri untuk berkembang. Oleh karena itu, kebiasaan menjaga kebersihan mulut sangat penting untuk mengurangi jumlah bakteri penyebab karies. Menyikat gigi secara rutin, membersihkan sela-sela gigi, dan berkumur setelah makan dapat membantu menjaga kesehatan rongga mulut (Kemenkes RI, 2022).</p>
+                <p>Banyak orang tidak menyadari bahwa bakteri di dalam mulut dapat berkembang sangat cepat. Dalam waktu beberapa jam setelah makan, sisa makanan yang tidak dibersihkan dapat menjadi tempat pertumbuhan bakteri. Hal ini menunjukkan bahwa menjaga kebersihan gigi harus dilakukan secara rutin dan tidak boleh dianggap sepele (Sriyono, 2015).</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">2.2 Pengaruh Makanan dan Minuman Manis</h3>
+                <p>Makanan dan minuman manis menjadi salah satu penyebab utama terjadinya karies gigi. Gula yang terkandung di dalam makanan akan dimanfaatkan oleh bakteri di dalam mulut untuk menghasilkan asam yang merusak enamel gigi (WHO, 2023).</p>
+                <p>Saat ini, konsumsi makanan dan minuman manis di kalangan masyarakat, terutama remaja, semakin meningkat. Berbagai jenis minuman seperti boba, kopi susu, soda, minuman energi, dan teh manis menjadi bagian dari gaya hidup sehari-hari. Selain itu, makanan ringan seperti permen, cokelat, dan kue juga sering dikonsumsi tanpa memperhatikan dampaknya terhadap kesehatan gigi (Hello Sehat, 2024).</p>
+                <p>Makanan yang lengket seperti karamel dan cokelat memiliki risiko lebih tinggi menyebabkan karies karena sisa gula lebih mudah menempel pada permukaan gigi dalam waktu yang lama. Semakin lama gula menempel pada gigi, maka semakin banyak asam yang dihasilkan oleh bakteri (Tarigan, 2013).</p>
+                <p>Kebiasaan mengonsumsi makanan manis sebelum tidur juga sangat berbahaya bagi kesehatan gigi. Pada malam hari, produksi air liur berkurang sehingga kemampuan mulut untuk membersihkan sisa makanan menjadi menurun. Akibatnya, bakteri lebih mudah berkembang dan merusak gigi selama seseorang tidur (Halodoc, 2024).</p>
+                <p>Selain jumlah gula yang dikonsumsi, frekuensi konsumsi juga sangat memengaruhi kesehatan gigi. Mengonsumsi makanan manis sedikit demi sedikit tetapi sering dapat lebih berbahaya dibandingkan makan dalam jumlah banyak sekaligus. Hal ini karena gigi akan lebih sering terkena asam yang dihasilkan bakteri (Kidd & Fejerskov, 2016).</p>
+                <p>Oleh karena itu, masyarakat dianjurkan untuk membatasi konsumsi makanan dan minuman manis serta memperbanyak konsumsi makanan sehat seperti buah dan sayur agar kesehatan gigi tetap terjaga.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">2.3 Kebiasaan Jarang Menyikat Gigi</h3>
+                <p>Menyikat gigi merupakan langkah paling sederhana untuk menjaga kesehatan gigi dan mulut. Namun, masih banyak masyarakat yang belum memiliki kebiasaan menyikat gigi secara rutin dan benar. Kebiasaan ini menjadi salah satu penyebab utama tingginya angka karies gigi (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Dokter gigi menyarankan agar menyikat gigi dilakukan minimal dua kali sehari, yaitu setelah sarapan dan sebelum tidur malam. Menyikat gigi sebelum tidur sangat penting karena sisa makanan yang tertinggal di mulut dapat menjadi sumber makanan bagi bakteri selama tidur (Kemenkes RI, 2022).</p>
+                <p>Sayangnya, masih banyak orang yang malas menyikat gigi sebelum tidur karena merasa lelah atau menganggap kebiasaan tersebut tidak terlalu penting. Padahal, malam hari merupakan waktu paling berisiko bagi perkembangan bakteri di dalam mulut karena produksi air liur berkurang (WHO, 2023).</p>
+                <p>Selain frekuensi menyikat gigi, teknik menyikat gigi juga perlu diperhatikan. Banyak orang menyikat gigi terlalu cepat sehingga tidak semua bagian gigi dibersihkan dengan baik. Sela-sela gigi dan bagian belakang gigi sering kali terlewat sehingga plak dan sisa makanan masih menempel pada gigi (Tarigan, 2013).</p>
+                <p>Penggunaan pasta gigi yang mengandung fluoride juga penting untuk membantu memperkuat enamel gigi dan mencegah kerusakan lebih lanjut. Fluoride dapat membantu proses remineralisasi atau pengembalian mineral pada enamel gigi yang mulai rusak (Kidd & Fejerskov, 2016).</p>
+                <p>Dengan menjaga kebiasaan menyikat gigi secara rutin dan benar, risiko terjadinya karies dapat dikurangi secara signifikan.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">2.4 Kurangnya Kesadaran Menjaga Kebersihan Gigi</h3>
+                <p>Kurangnya kesadaran masyarakat terhadap pentingnya menjaga kesehatan gigi menjadi salah satu faktor utama tingginya kasus karies di Indonesia. Banyak orang lebih memperhatikan kesehatan tubuh secara umum dibandingkan kesehatan gigi dan mulut (Sriyono, 2015).</p>
+                <p>Sebagian masyarakat hanya pergi ke dokter gigi ketika sudah mengalami sakit yang parah. Padahal, pemeriksaan rutin sangat penting untuk mendeteksi kerusakan kecil sebelum berkembang menjadi lebih serius. Pemeriksaan sejak dini dapat membantu mencegah kerusakan gigi yang lebih parah dan biaya pengobatan yang mahal (Kemenkes RI, 2022).</p>
+                <p>Kurangnya edukasi mengenai cara menjaga kesehatan gigi juga memengaruhi rendahnya kesadaran masyarakat. Tidak semua orang memahami pentingnya menyikat gigi dengan benar, menggunakan benang gigi, dan membatasi konsumsi gula (WHO, 2023).</p>
+                <p>Selain itu, rasa takut terhadap dokter gigi juga membuat sebagian orang memilih menunda pemeriksaan. Banyak masyarakat masih menganggap perawatan gigi sebagai sesuatu yang menyakitkan sehingga enggan memeriksakan kondisi giginya (Halodoc, 2024).</p>
+                <p>Kurangnya kesadaran menjaga kesehatan gigi dapat menyebabkan berbagai masalah kesehatan di kemudian hari. Oleh karena itu, edukasi mengenai kesehatan gigi perlu ditingkatkan melalui keluarga, sekolah, dan lingkungan masyarakat.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">2.5 Faktor Gaya Hidup Remaja dan Generasi Muda</h3>
+                <p>Gaya hidup modern memiliki pengaruh besar terhadap kesehatan gigi, terutama pada remaja dan generasi muda. Saat ini, konsumsi makanan cepat saji dan minuman tinggi gula sudah menjadi bagian dari kehidupan sehari-hari. Kebiasaan tersebut dapat meningkatkan risiko terjadinya karies apabila tidak diimbangi dengan menjaga kebersihan gigi (WHO, 2023).</p>
+                <p>Remaja sering mengonsumsi minuman seperti soda, kopi susu, dan minuman kekinian tanpa menyadari tingginya kandungan gula di dalamnya. Selain itu, kebiasaan begadang dan pola hidup tidak sehat juga dapat memengaruhi kesehatan tubuh dan kesehatan mulut secara keseluruhan (Hello Sehat, 2024).</p>
+                <p>Kesibukan sekolah, media sosial, permainan daring, dan berbagai aktivitas lainnya membuat sebagian remaja kurang memperhatikan kesehatan gigi. Banyak remaja terlalu lelah untuk menyikat gigi sebelum tidur atau malas memeriksakan gigi ke dokter (Alodokter, 2024).</p>
+                <p>Selain itu, tren makanan dan minuman viral di media sosial juga sering memengaruhi pola konsumsi remaja. Banyak produk minuman kekinian mengandung gula dalam jumlah tinggi yang dapat meningkatkan risiko kerusakan gigi apabila dikonsumsi secara berlebihan (Tarigan, 2013).</p>
+                <p>Padahal, menjaga kesehatan gigi sejak usia muda sangat penting untuk mencegah berbagai masalah kesehatan di masa depan. Dengan menerapkan pola hidup sehat, mengurangi konsumsi gula, dan menjaga kebersihan gigi secara rutin, generasi muda dapat menjaga kesehatan gigi dan meningkatkan kualitas hidup mereka.</p>
+            </section>
+
+            <hr class="border-slate-200 mb-16">
+
+            <!-- BAB 3 -->
+            <section id="bab3" class="mb-16 scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-yellow-100 text-yellow-600 p-2 rounded-lg"><i class="ph ph-warning-circle text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 3 — Tanda dan Gejala Karies Gigi</h2>
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">3.1 Munculnya Noda pada Gigi</h3>
+                <p>Salah satu tanda awal terjadinya karies gigi adalah munculnya noda atau bercak pada permukaan gigi. Pada tahap awal, noda biasanya berwarna putih kusam akibat hilangnya mineral pada enamel gigi. Kondisi ini sering kali tidak disadari karena tidak menimbulkan rasa sakit dan terlihat seperti perubahan warna biasa pada gigi (Kidd & Fejerskov, 2016).</p>
+                <p>Seiring berjalannya waktu, bercak putih tersebut dapat berubah menjadi cokelat atau hitam apabila kerusakan gigi semakin parah. Perubahan warna ini terjadi akibat proses demineralisasi enamel yang berlangsung terus-menerus karena paparan asam dari bakteri di dalam mulut (Tarigan, 2013).</p>
+                <p>Banyak orang menganggap noda kecil pada gigi hanyalah masalah penampilan sehingga tidak segera memeriksakan diri ke dokter gigi. Padahal, noda tersebut dapat menjadi tanda awal terbentuknya karies yang jika dibiarkan akan berkembang menjadi lubang pada gigi (Sriyono, 2015).</p>
+                <p>Noda pada gigi biasanya muncul pada bagian yang sulit dibersihkan, seperti sela-sela gigi atau bagian belakang gigi. Oleh karena itu, penting untuk memperhatikan kebersihan seluruh bagian gigi agar sisa makanan tidak menumpuk dan menjadi tempat berkembangnya bakteri (Kemenkes RI, 2022).</p>
+                <p>Selain akibat karies, perubahan warna gigi juga dapat dipengaruhi oleh kebiasaan mengonsumsi kopi, teh, soda, atau merokok. Namun, apabila noda disertai rasa ngilu atau kerusakan pada permukaan gigi, maka kondisi tersebut perlu segera diperiksa oleh dokter gigi untuk memastikan penyebabnya (Alodokter, 2024).</p>
+                <p>Mendeteksi tanda awal karies sangat penting agar kerusakan gigi dapat dicegah sebelum menjadi lebih parah. Pemeriksaan rutin ke dokter gigi setiap enam bulan sekali dapat membantu mengetahui kondisi kesehatan gigi sejak dini (WHO, 2023).</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">3.2 Gigi Sensitif</h3>
+                <p>Gigi sensitif merupakan salah satu gejala yang sering dialami oleh penderita karies. Kondisi ini ditandai dengan rasa ngilu atau tidak nyaman saat mengonsumsi makanan dan minuman panas, dingin, manis, atau asam. Sensasi tersebut muncul karena enamel gigi mulai rusak sehingga bagian dentin menjadi lebih terbuka dan mudah terpapar rangsangan dari luar (Kidd & Fejerskov, 2016).</p>
+                <p>Pada awalnya, rasa sensitif biasanya hanya berlangsung beberapa detik. Namun, jika kerusakan gigi terus berkembang, rasa ngilu dapat menjadi lebih sering dan semakin mengganggu aktivitas sehari-hari. Banyak orang baru menyadari adanya masalah pada gigi ketika mulai merasakan sensitivitas yang berlebihan (Tarigan, 2013).</p>
+                <p>Gigi sensitif sering dianggap sebagai hal biasa sehingga banyak orang memilih mengabaikannya. Padahal, sensitivitas pada gigi dapat menjadi tanda awal adanya kerusakan enamel atau karies yang mulai berkembang. Jika tidak segera ditangani, kerusakan dapat mencapai saraf gigi dan menyebabkan rasa sakit yang lebih parah (Halodoc, 2024).</p>
+                <p>Selain karies, gigi sensitif juga dapat disebabkan oleh kebiasaan menyikat gigi terlalu keras, penggunaan pasta gigi yang tidak sesuai, atau konsumsi makanan asam secara berlebihan. Namun, apabila sensitivitas disertai lubang pada gigi, maka kemungkinan besar kondisi tersebut berkaitan dengan karies (Hello Sehat, 2024).</p>
+                <p>Rasa sensitif pada gigi dapat memengaruhi kenyamanan seseorang saat makan dan minum. Beberapa penderita bahkan menghindari makanan tertentu karena takut merasakan nyeri. Kondisi ini dapat berdampak pada pola makan dan kesehatan tubuh apabila berlangsung dalam waktu lama (WHO, 2023).</p>
+                <p>Untuk mengurangi sensitivitas, seseorang dianjurkan menggunakan pasta gigi khusus gigi sensitif dan menjaga kebersihan gigi secara rutin. Namun, pemeriksaan ke dokter gigi tetap diperlukan untuk mengetahui penyebab utama dan mendapatkan penanganan yang tepat (Kemenkes RI, 2022).</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">3.3 Nyeri Saat Makan atau Minum</h3>
+                <p>Nyeri saat makan atau minum merupakan gejala karies yang cukup sering dialami ketika kerusakan gigi mulai bertambah parah. Rasa nyeri biasanya muncul saat mengunyah makanan atau ketika gigi terkena makanan panas, dingin, maupun manis (Tarigan, 2013).</p>
+                <p>Rasa sakit tersebut terjadi karena lapisan pelindung gigi sudah mulai rusak sehingga rangsangan dari luar dapat mencapai bagian dentin atau saraf gigi. Semakin dalam kerusakan gigi, maka rasa nyeri yang dirasakan juga akan semakin kuat (Kidd & Fejerskov, 2016).</p>
+                <p>Pada beberapa kasus, nyeri hanya terasa sesekali. Namun, pada kondisi yang lebih parah, rasa sakit dapat muncul terus-menerus bahkan tanpa adanya rangsangan makanan atau minuman. Hal ini menunjukkan bahwa infeksi sudah mencapai bagian dalam gigi dan memerlukan penanganan segera (Alodokter, 2024).</p>
+                <p>Nyeri akibat karies dapat mengganggu aktivitas sehari-hari, terutama saat makan. Banyak penderita menjadi kesulitan mengunyah makanan sehingga nafsu makan menurun. Jika kondisi ini berlangsung lama, maka asupan nutrisi tubuh juga dapat terganggu (WHO, 2023).</p>
+                <p>Beberapa orang mencoba mengurangi rasa sakit dengan mengonsumsi obat pereda nyeri tanpa memeriksakan kondisi giginya ke dokter. Padahal, obat hanya mengurangi gejala sementara dan tidak mengatasi penyebab utama kerusakan gigi. Jika dibiarkan, infeksi dapat berkembang menjadi lebih serius (Sriyono, 2015).</p>
+                <p>Oleh karena itu, rasa nyeri pada gigi tidak boleh dianggap sepele. Pemeriksaan dan penanganan sejak dini sangat penting untuk mencegah kerusakan yang lebih parah dan mempertahankan kesehatan gigi.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">3.4 Bau Mulut</h3>
+                <p>Bau mulut atau halitosis juga dapat menjadi salah satu tanda adanya karies gigi. Bau mulut terjadi akibat penumpukan bakteri dan sisa makanan di dalam rongga mulut yang tidak dibersihkan dengan baik (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Pada penderita karies, lubang pada gigi dapat menjadi tempat menumpuknya sisa makanan sehingga bakteri berkembang lebih banyak dan menghasilkan bau tidak sedap. Semakin besar lubang pada gigi, maka semakin sulit pula membersihkan bagian tersebut dengan sempurna (Tarigan, 2013).</p>
+                <p>Bau mulut sering membuat seseorang merasa kurang percaya diri ketika berbicara dengan orang lain. Banyak remaja merasa malu saat berinteraksi karena takut orang lain mencium bau tidak sedap dari mulut mereka (Hello Sehat, 2024).</p>
+                <p>Selain disebabkan oleh karies, bau mulut juga dapat dipengaruhi oleh kebersihan lidah yang kurang terjaga, radang gusi, atau kebiasaan merokok. Namun, apabila bau mulut disertai rasa sakit dan lubang pada gigi, maka kondisi tersebut perlu segera diperiksa oleh dokter gigi (Halodoc, 2024).</p>
+                <p>Menjaga kebersihan gigi dan mulut secara rutin merupakan langkah penting untuk mencegah bau mulut. Menyikat gigi, membersihkan lidah, menggunakan benang gigi, dan berkumur dapat membantu mengurangi jumlah bakteri di dalam mulut (WHO, 2023).</p>
+                <p>Jika bau mulut tidak kunjung hilang meskipun sudah menjaga kebersihan mulut, maka pemeriksaan ke dokter gigi sangat dianjurkan untuk mengetahui penyebabnya secara lebih jelas.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">3.5 Lubang pada Gigi</h3>
+                <p>Lubang pada gigi merupakan tanda paling umum dan paling mudah dikenali pada penderita karies. Lubang terbentuk akibat kerusakan enamel dan dentin yang terus-menerus terkena asam dari bakteri di dalam mulut (Kidd & Fejerskov, 2016).</p>
+                <p>Pada awalnya, lubang biasanya berukuran kecil dan sulit terlihat. Namun, apabila tidak segera ditangani, lubang akan semakin besar dan dapat mencapai bagian saraf gigi. Kondisi ini dapat menyebabkan rasa sakit yang hebat bahkan infeksi serius (Tarigan, 2013).</p>
+                <p>Lubang pada gigi sering kali menjadi tempat tersangkutnya sisa makanan sehingga mempercepat pertumbuhan bakteri. Akibatnya, kerusakan gigi dapat berkembang lebih cepat dan menyebabkan bau mulut serta rasa tidak nyaman saat makan (Kemenkes RI, 2022).</p>
+                <p>Sebagian orang merasa takut pergi ke dokter gigi sehingga memilih membiarkan lubang pada gigi semakin besar. Padahal, penanganan sejak dini seperti penambalan gigi dapat membantu menghentikan perkembangan karies sebelum kerusakan menjadi lebih parah (Sriyono, 2015).</p>
+                <p>Jika lubang sudah terlalu besar dan mencapai saraf gigi, maka perawatan yang dibutuhkan akan lebih kompleks seperti perawatan saluran akar atau bahkan pencabutan gigi. Oleh karena itu, pemeriksaan rutin sangat penting untuk mendeteksi lubang kecil sebelum berkembang menjadi lebih serius (Alodokter, 2024).</p>
+                <p>Menjaga kesehatan gigi melalui kebiasaan menyikat gigi secara rutin, mengurangi konsumsi gula, dan memeriksakan gigi ke dokter merupakan langkah penting untuk mencegah terbentuknya lubang pada gigi.</p>
+            </section>
+
+            <hr class="border-slate-200 mb-16">
+
+            <!-- BAB 4 -->
+            <section id="bab4" class="mb-16 scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-orange-100 text-orange-600 p-2 rounded-lg"><i class="ph ph-trend-down text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 4 — Dampak Karies Gigi</h2>
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">4.1 Gangguan terhadap Kesehatan Mulut</h3>
+                <p>Karies gigi dapat memberikan dampak yang besar terhadap kesehatan mulut apabila tidak segera ditangani. Pada tahap awal, karies mungkin hanya menyebabkan bercak kecil atau rasa ngilu ringan. Namun, seiring waktu, kerusakan dapat berkembang hingga merusak lapisan enamel, dentin, bahkan mencapai saraf gigi (Kidd & Fejerskov, 2016).</p>
+                <p>Kerusakan pada gigi akibat karies dapat menyebabkan rasa nyeri yang cukup parah. Rasa sakit biasanya muncul ketika penderita mengonsumsi makanan panas, dingin, manis, atau saat mengunyah makanan. Jika kondisi semakin memburuk, rasa sakit bahkan dapat muncul tanpa adanya rangsangan apa pun (Tarigan, 2013).</p>
+                <p>Selain rasa sakit, karies juga dapat menyebabkan infeksi pada jaringan di sekitar gigi. Infeksi tersebut dapat menimbulkan pembengkakan pada gusi dan pipi sehingga membuat penderita merasa tidak nyaman. Pada kasus tertentu, infeksi yang tidak ditangani dapat menyebar ke bagian tubuh lain dan menyebabkan komplikasi yang lebih serius (WHO, 2023).</p>
+                <p>Karies juga dapat menyebabkan kerusakan permanen pada struktur gigi. Gigi yang sudah berlubang besar biasanya menjadi rapuh dan mudah patah. Jika kerusakan sudah terlalu parah, maka gigi mungkin tidak dapat dipertahankan lagi dan harus dicabut (Sriyono, 2015).</p>
+                <p>Selain itu, karies yang tidak diobati dapat menyebabkan bau mulut akibat penumpukan bakteri dan sisa makanan di dalam lubang gigi. Kondisi ini sering kali membuat penderita merasa kurang nyaman saat berbicara dengan orang lain (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Oleh karena itu, menjaga kesehatan gigi sangat penting untuk mencegah berbagai gangguan kesehatan mulut yang dapat memengaruhi kualitas hidup seseorang.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">4.2 Menurunnya Rasa Percaya Diri</h3>
+                <p>Karies gigi tidak hanya berdampak pada kesehatan fisik, tetapi juga dapat memengaruhi kondisi psikologis seseorang. Salah satu dampak yang paling sering dirasakan adalah menurunnya rasa percaya diri akibat kondisi gigi yang rusak atau berubah warna (Hello Sehat, 2024).</p>
+                <p>Banyak penderita karies merasa malu ketika berbicara, tertawa, atau tersenyum karena takut kondisi giginya diperhatikan oleh orang lain. Gigi yang berlubang, berwarna hitam, atau menyebabkan bau mulut sering membuat seseorang merasa tidak nyaman dalam berinteraksi sosial (Halodoc, 2024).</p>
+                <p>Di kalangan remaja, penampilan memiliki pengaruh besar terhadap rasa percaya diri. Remaja yang mengalami masalah pada gigi sering merasa minder saat bergaul dengan teman-temannya. Bahkan, sebagian remaja memilih menghindari berbicara terlalu dekat dengan orang lain karena takut bau mulutnya tercium (Sriyono, 2015).</p>
+                <p>Kondisi tersebut dapat memengaruhi hubungan sosial dan kesehatan mental seseorang. Rasa malu yang berlebihan dapat menyebabkan seseorang menjadi kurang aktif dalam lingkungan sekolah maupun masyarakat. Dalam jangka panjang, hal ini dapat memengaruhi perkembangan kepribadian dan kemampuan komunikasi seseorang (WHO, 2023).</p>
+                <p>Selain itu, rasa sakit akibat karies juga dapat membuat seseorang mudah marah, sulit berkonsentrasi, dan merasa stres. Ketidaknyamanan yang berlangsung terus-menerus dapat memengaruhi suasana hati dan kualitas hidup penderita (Tarigan, 2013).</p>
+                <p>Oleh karena itu, menjaga kesehatan gigi bukan hanya penting untuk kesehatan tubuh, tetapi juga untuk menjaga rasa percaya diri dan kenyamanan dalam kehidupan sehari-hari.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">4.3 Gangguan terhadap Aktivitas Belajar dan Bekerja</h3>
+                <p>Karies gigi dapat mengganggu aktivitas sehari-hari, termasuk kegiatan belajar dan bekerja. Rasa sakit yang muncul akibat gigi berlubang sering membuat penderita sulit berkonsentrasi saat menjalankan aktivitasnya (Kemenkes RI, 2022).</p>
+                <p>Pada anak-anak dan remaja, sakit gigi dapat menyebabkan kesulitan fokus saat mengikuti pelajaran di sekolah. Rasa nyeri yang terus-menerus membuat siswa sulit memahami materi pelajaran dan mudah kehilangan konsentrasi. Bahkan, beberapa siswa terpaksa tidak masuk sekolah karena mengalami sakit gigi yang parah (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Selain mengganggu konsentrasi belajar, karies juga dapat memengaruhi prestasi akademik siswa. Ketika seseorang sering merasa sakit atau tidak nyaman, maka motivasi belajar dapat menurun. Hal ini menunjukkan bahwa kesehatan gigi memiliki hubungan erat dengan kualitas pendidikan dan produktivitas seseorang (WHO, 2023).</p>
+                <p>Pada orang dewasa, karies juga dapat mengganggu pekerjaan. Rasa sakit pada gigi membuat seseorang sulit fokus bekerja dan mudah merasa lelah. Dalam beberapa kasus, penderita harus izin bekerja untuk menjalani pengobatan atau perawatan gigi (Sriyono, 2015).</p>
+                <p>Gangguan tidur akibat nyeri gigi juga dapat memengaruhi kondisi tubuh. Kurang tidur membuat seseorang mudah mengantuk, sulit berkonsentrasi, dan menurunkan produktivitas dalam menjalankan aktivitas sehari-hari (Tarigan, 2013).</p>
+                <p>Oleh karena itu, menjaga kesehatan gigi sangat penting agar aktivitas belajar, bekerja, dan kegiatan sehari-hari dapat berjalan dengan baik tanpa gangguan.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">4.4 Dampak terhadap Kesehatan Tubuh Secara Keseluruhan</h3>
+                <p>Banyak orang menganggap bahwa kesehatan gigi hanya berhubungan dengan mulut. Padahal, kesehatan gigi memiliki hubungan erat dengan kesehatan tubuh secara keseluruhan. Infeksi pada gigi dapat memengaruhi kondisi tubuh apabila tidak segera ditangani (WHO, 2023).</p>
+                <p>Karies yang sudah parah dapat menyebabkan infeksi pada jaringan di sekitar gigi dan gusi. Dalam beberapa kasus, bakteri dari infeksi tersebut dapat menyebar melalui aliran darah ke bagian tubuh lain sehingga meningkatkan risiko gangguan kesehatan yang lebih serius (Kidd & Fejerskov, 2016).</p>
+                <p>Rasa sakit akibat karies juga dapat menyebabkan seseorang kesulitan makan dan mengunyah makanan. Akibatnya, asupan nutrisi tubuh menjadi berkurang dan kondisi kesehatan dapat menurun. Jika berlangsung dalam waktu lama, hal ini dapat memengaruhi pertumbuhan dan daya tahan tubuh seseorang (Tarigan, 2013).</p>
+                <p>Pada anak-anak, gangguan kesehatan gigi dapat memengaruhi perkembangan tubuh karena kurangnya asupan makanan bergizi akibat kesulitan makan. Anak yang mengalami sakit gigi biasanya menjadi lebih memilih makanan lunak dan mengurangi konsumsi makanan tertentu (Kemenkes RI, 2022).</p>
+                <p>Selain itu, infeksi pada rongga mulut juga dapat menyebabkan bau mulut kronis dan peradangan pada gusi. Kondisi ini menunjukkan bahwa menjaga kesehatan gigi sangat penting untuk mendukung kesehatan tubuh secara menyeluruh (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Dengan menjaga kesehatan gigi dan mulut secara rutin, risiko berbagai gangguan kesehatan dapat dikurangi sehingga kualitas hidup seseorang menjadi lebih baik.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">4.5 Dampak Ekonomi dan Biaya Perawatan</h3>
+                <p>Karies gigi juga dapat memberikan dampak ekonomi bagi penderita dan keluarganya. Banyak orang baru memeriksakan kondisi giginya ketika kerusakan sudah cukup parah sehingga membutuhkan biaya pengobatan yang lebih besar (Sriyono, 2015).</p>
+                <p>Pada tahap awal, karies biasanya dapat ditangani dengan penambalan sederhana yang biayanya relatif lebih murah. Namun, jika kerusakan sudah mencapai saraf gigi, maka penderita mungkin membutuhkan perawatan saluran akar, pemasangan mahkota gigi, atau bahkan pencabutan gigi yang biayanya lebih mahal (Alodokter, 2024).</p>
+                <p>Selain biaya pengobatan, penderita juga dapat mengalami kerugian akibat terganggunya aktivitas sekolah atau pekerjaan. Ketika seseorang harus izin karena sakit gigi, maka produktivitas belajar dan bekerja menjadi menurun (WHO, 2023).</p>
+                <p>Bagi sebagian keluarga, biaya perawatan gigi yang mahal dapat menjadi beban ekonomi tambahan. Oleh karena itu, pencegahan karies jauh lebih baik dan lebih murah dibandingkan pengobatan ketika kondisi sudah parah (Kemenkes RI, 2022).</p>
+                <p>Masyarakat perlu memahami bahwa menjaga kesehatan gigi merupakan investasi jangka panjang bagi kesehatan tubuh dan kualitas hidup. Kebiasaan sederhana seperti menyikat gigi secara rutin dan memeriksakan gigi ke dokter dapat membantu mengurangi risiko pengeluaran besar akibat perawatan gigi di masa depan (Tarigan, 2013).</p>
+                <p>Dengan meningkatnya kesadaran masyarakat terhadap pentingnya kesehatan gigi, diharapkan angka kasus karies dapat berkurang sehingga kualitas kesehatan masyarakat menjadi lebih baik.</p>
+            </section>
+
+            <hr class="border-slate-200 mb-16">
+
+            <!-- BAB 5 -->
+            <section id="bab5" class="mb-16 scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-green-100 text-green-600 p-2 rounded-lg"><i class="ph ph-shield-check text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 5 — Cara Mencegah Karies Gigi</h2>
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">5.1 Menyikat Gigi dengan Benar</h3>
+                <p>Menyikat gigi merupakan langkah paling sederhana dan paling penting dalam menjaga kesehatan gigi dan mulut. Kebiasaan menyikat gigi secara rutin dapat membantu membersihkan sisa makanan, mengurangi plak, dan mencegah perkembangan bakteri penyebab karies (Kemenkes RI, 2022).</p>
+                <p>Dokter gigi menyarankan agar menyikat gigi dilakukan minimal dua kali sehari, yaitu setelah sarapan dan sebelum tidur malam. Menyikat gigi sebelum tidur sangat penting karena pada malam hari produksi air liur berkurang sehingga bakteri lebih mudah berkembang di dalam mulut (WHO, 2023).</p>
+                <p>Selain waktu menyikat gigi, teknik menyikat gigi juga perlu diperhatikan. Banyak orang menyikat gigi terlalu cepat atau terlalu keras sehingga tidak membersihkan seluruh bagian gigi secara maksimal. Menyikat gigi yang terlalu keras bahkan dapat merusak enamel dan menyebabkan gusi terluka (Tarigan, 2013).</p>
+                <p>Cara menyikat gigi yang benar adalah dengan menggunakan gerakan memutar secara perlahan pada seluruh permukaan gigi, termasuk bagian depan, belakang, dan sela-sela gigi. Lidah juga perlu dibersihkan karena dapat menjadi tempat berkembangnya bakteri penyebab bau mulut (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Penggunaan sikat gigi yang sesuai juga sangat penting. Sikat gigi dengan bulu yang terlalu keras dapat melukai gusi, sedangkan sikat gigi yang terlalu lembut mungkin kurang efektif membersihkan plak. Oleh karena itu, dianjurkan menggunakan sikat gigi berbulu lembut dan menggantinya setiap tiga bulan sekali (Hello Sehat, 2024).</p>
+                <p>Selain itu, menyikat gigi tidak boleh dilakukan secara terburu-buru. Waktu ideal untuk menyikat gigi adalah sekitar dua menit agar seluruh bagian gigi dapat dibersihkan dengan baik. Kebiasaan sederhana ini dapat membantu mengurangi risiko terjadinya karies secara signifikan (Halodoc, 2024).</p>
+                <p>Dengan membiasakan diri menyikat gigi secara rutin dan benar, kesehatan gigi dan mulut dapat terjaga sehingga risiko gigi berlubang menjadi lebih rendah.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">5.2 Memilih Pasta Gigi yang Tepat</h3>
+                <p>Pasta gigi memiliki peran penting dalam menjaga kesehatan gigi dan mencegah karies. Salah satu kandungan utama yang dianjurkan dalam pasta gigi adalah fluoride. Fluoride berfungsi membantu memperkuat enamel gigi dan melindungi gigi dari kerusakan akibat asam yang dihasilkan bakteri (Kidd & Fejerskov, 2016).</p>
+                <p>Penggunaan pasta gigi berfluoride secara rutin terbukti efektif dalam mengurangi risiko terjadinya gigi berlubang. Fluoride bekerja dengan membantu proses remineralisasi atau pengembalian mineral pada enamel gigi yang mulai rusak (WHO, 2023).</p>
+                <p>Saat ini terdapat berbagai jenis pasta gigi di pasaran dengan fungsi yang berbeda-beda, seperti pasta gigi untuk gigi sensitif, pemutih gigi, atau kesehatan gusi. Pemilihan pasta gigi sebaiknya disesuaikan dengan kebutuhan masing-masing individu (Kemenkes RI, 2022).</p>
+                <p>Sebagian masyarakat memilih pasta gigi hanya berdasarkan rasa atau iklan tanpa memperhatikan kandungannya. Padahal, memilih pasta gigi yang tepat sangat penting untuk menjaga kesehatan gigi dalam jangka panjang (Sriyono, 2015).</p>
+                <p>Selain pasta gigi, penggunaan obat kumur juga dapat membantu menjaga kebersihan rongga mulut. Obat kumur dapat membantu mengurangi jumlah bakteri di dalam mulut dan memberikan rasa segar setelah menyikat gigi. Namun, penggunaan obat kumur sebaiknya tidak menggantikan kebiasaan menyikat gigi (Tarigan, 2013).</p>
+                <p>Masyarakat juga perlu berhati-hati terhadap penggunaan produk pemutih gigi yang berlebihan. Beberapa produk dapat menyebabkan enamel gigi menjadi tipis apabila digunakan tanpa pengawasan yang tepat. Oleh karena itu, konsultasi dengan dokter gigi sangat dianjurkan sebelum menggunakan produk tertentu (Alodokter, 2024).</p>
+                <p>Dengan memilih pasta gigi yang tepat dan menggunakannya secara rutin, kesehatan gigi dapat terjaga dengan lebih baik dan risiko karies dapat dikurangi.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">5.3 Mengurangi Konsumsi Makanan dan Minuman Manis</h3>
+                <p>Konsumsi makanan dan minuman manis yang berlebihan merupakan salah satu penyebab utama terjadinya karies gigi. Gula yang menempel pada gigi akan dimanfaatkan oleh bakteri di dalam mulut untuk menghasilkan asam yang merusak enamel gigi (WHO, 2023).</p>
+                <p>Saat ini, makanan dan minuman tinggi gula sangat mudah ditemukan, terutama di kalangan remaja. Minuman seperti soda, kopi susu, boba, teh manis, dan minuman energi sering dikonsumsi setiap hari tanpa disadari dapat meningkatkan risiko kerusakan gigi (Hello Sehat, 2024).</p>
+                <p>Selain jumlah gula, frekuensi konsumsi juga sangat memengaruhi kesehatan gigi. Mengonsumsi makanan manis sedikit demi sedikit tetapi sering dapat lebih berbahaya dibandingkan mengonsumsi dalam jumlah banyak sekaligus. Hal ini karena gigi akan lebih sering terkena paparan asam dari bakteri (Kidd & Fejerskov, 2016).</p>
+                <p>Makanan yang lengket seperti permen dan karamel juga lebih mudah menempel pada permukaan gigi sehingga sulit dibersihkan. Jika sisa makanan tersebut tidak segera dibersihkan, bakteri akan berkembang lebih cepat dan meningkatkan risiko karies (Tarigan, 2013).</p>
+                <p>Untuk menjaga kesehatan gigi, masyarakat dianjurkan mengurangi konsumsi makanan dan minuman manis serta memperbanyak konsumsi air putih, buah, dan sayur. Buah dan sayur mengandung vitamin serta serat yang baik untuk kesehatan tubuh dan rongga mulut (Kemenkes RI, 2022).</p>
+                <p>Selain itu, berkumur atau menyikat gigi setelah mengonsumsi makanan manis dapat membantu mengurangi sisa gula yang menempel pada gigi. Kebiasaan kecil ini sangat penting untuk menjaga kesehatan gigi dalam jangka panjang (Halodoc, 2024).</p>
+                <p>Dengan mengatur pola makan yang sehat, risiko terjadinya karies dapat dikurangi dan kesehatan tubuh secara keseluruhan juga menjadi lebih baik.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">5.4 Rutin Memeriksakan Gigi ke Dokter</h3>
+                <p>Pemeriksaan gigi secara rutin merupakan langkah penting dalam mencegah dan mendeteksi karies sejak dini. Banyak orang hanya pergi ke dokter gigi ketika sudah mengalami rasa sakit yang parah. Padahal, pemeriksaan rutin dapat membantu menemukan kerusakan kecil sebelum berkembang menjadi lebih serius (Sriyono, 2015).</p>
+                <p>Dokter gigi menyarankan agar pemeriksaan dilakukan minimal enam bulan sekali. Melalui pemeriksaan rutin, dokter dapat membersihkan plak dan karang gigi serta memberikan saran mengenai cara menjaga kesehatan gigi yang benar (Kemenkes RI, 2022).</p>
+                <p>Pemeriksaan rutin juga membantu mengurangi risiko kerusakan gigi yang lebih parah dan biaya pengobatan yang mahal. Penanganan sejak dini biasanya lebih sederhana dan lebih murah dibandingkan perawatan ketika kondisi sudah berat (Tarigan, 2013).</p>
+                <p>Sebagian masyarakat masih merasa takut pergi ke dokter gigi karena menganggap perawatan gigi menyakitkan. Padahal, teknologi dalam bidang kedokteran gigi saat ini sudah berkembang sehingga banyak perawatan dapat dilakukan dengan lebih nyaman (Alodokter, 2024).</p>
+                <p>Selain itu, pemeriksaan rutin juga penting bagi pengguna kawat gigi atau behel. Sisa makanan lebih mudah tersangkut di sela-sela kawat sehingga risiko karies menjadi lebih tinggi apabila kebersihan gigi tidak dijaga dengan baik (Hello Sehat, 2024).</p>
+                <p>Dengan melakukan pemeriksaan secara rutin, kesehatan gigi dapat dipantau dengan lebih baik dan berbagai masalah kesehatan mulut dapat dicegah sejak dini.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">5.5 Menerapkan Pola Hidup Sehat</h3>
+                <p>Pola hidup sehat memiliki pengaruh besar terhadap kesehatan gigi dan mulut. Menjaga kebersihan gigi saja tidak cukup apabila tidak diimbangi dengan pola hidup yang baik. Kebiasaan sehari-hari seperti pola makan, kualitas tidur, dan aktivitas fisik juga memengaruhi kesehatan tubuh dan rongga mulut (WHO, 2023).</p>
+                <p>Mengonsumsi makanan bergizi seimbang sangat penting untuk menjaga kesehatan gigi. Makanan yang mengandung kalsium, fosfor, dan vitamin D membantu memperkuat struktur gigi dan tulang. Susu, ikan, telur, dan sayuran hijau merupakan contoh makanan yang baik untuk kesehatan gigi (Kemenkes RI, 2022).</p>
+                <p>Selain itu, minum air putih yang cukup juga membantu menjaga kelembapan rongga mulut dan membersihkan sisa makanan secara alami. Air liur memiliki fungsi penting dalam melindungi gigi dari asam dan membantu menjaga keseimbangan bakteri di dalam mulut (Kidd & Fejerskov, 2016).</p>
+                <p>Kebiasaan buruk seperti merokok juga dapat merusak kesehatan gigi dan mulut. Rokok dapat menyebabkan perubahan warna gigi, bau mulut, penyakit gusi, dan meningkatkan risiko kerusakan gigi (Tarigan, 2013).</p>
+                <p>Istirahat yang cukup dan mengurangi stres juga penting untuk menjaga kesehatan tubuh secara keseluruhan. Kondisi tubuh yang sehat membantu menjaga daya tahan tubuh sehingga risiko infeksi pada rongga mulut dapat berkurang (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Dengan menerapkan pola hidup sehat sejak dini, masyarakat dapat menjaga kesehatan gigi dan meningkatkan kualitas hidup secara keseluruhan.</p>
+            </section>
+
+            <hr class="border-slate-200 mb-16">
+
+            <!-- BAB 6 -->
+            <section id="bab6" class="mb-16 scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-blue-100 text-blue-600 p-2 rounded-lg"><i class="ph ph-first-aid text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 6 — Penanganan dan Pengobatan Karies Gigi</h2>
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">6.1 Pentingnya Penanganan Karies Sejak Dini</h3>
+                <p>Karies gigi merupakan masalah kesehatan yang tidak boleh dianggap sepele. Kerusakan kecil pada gigi dapat berkembang menjadi lebih parah apabila tidak segera ditangani. Oleh karena itu, penanganan karies sejak dini sangat penting untuk mencegah kerusakan yang lebih besar dan menjaga kesehatan gigi tetap baik (Kidd & Fejerskov, 2016).</p>
+                <p>Pada tahap awal, karies biasanya hanya berupa bercak putih atau lubang kecil pada permukaan gigi. Jika kondisi ini segera diperiksa ke dokter gigi, maka kerusakan masih dapat dihentikan melalui perawatan sederhana seperti penambalan gigi. Penanganan sejak dini biasanya lebih mudah, lebih cepat, dan biaya perawatannya juga lebih murah dibandingkan ketika kerusakan sudah parah (Tarigan, 2013).</p>
+                <p>Banyak masyarakat baru pergi ke dokter gigi ketika sudah merasakan nyeri hebat. Padahal, rasa sakit menunjukkan bahwa kerusakan gigi sudah mencapai bagian yang lebih dalam. Jika dibiarkan, infeksi dapat menyebar ke jaringan sekitar gigi dan menyebabkan komplikasi yang lebih serius (WHO, 2023).</p>
+                <p>Selain menjaga kesehatan gigi, penanganan sejak dini juga membantu mempertahankan fungsi gigi dalam mengunyah makanan. Gigi yang sehat sangat penting untuk membantu proses pencernaan dan menjaga kesehatan tubuh secara keseluruhan (Kemenkes RI, 2022).</p>
+                <p>Kurangnya kesadaran masyarakat terhadap pentingnya pemeriksaan rutin menjadi salah satu penyebab tingginya kasus karies yang terlambat ditangani. Sebagian orang masih takut pergi ke dokter gigi atau menganggap masalah gigi akan sembuh sendiri. Padahal, karies tidak dapat sembuh tanpa penanganan yang tepat (Sriyono, 2015).</p>
+                <p>Dengan melakukan pemeriksaan dan pengobatan sejak dini, kerusakan gigi dapat dicegah sehingga kualitas hidup seseorang menjadi lebih baik dan nyaman.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">6.2 Penambalan Gigi</h3>
+                <p>Penambalan gigi merupakan salah satu metode pengobatan yang paling umum dilakukan untuk mengatasi karies. Perawatan ini dilakukan dengan membersihkan bagian gigi yang rusak akibat karies, kemudian lubang pada gigi ditutup menggunakan bahan tambalan khusus (Tarigan, 2013).</p>
+                <p>Tujuan utama penambalan gigi adalah menghentikan perkembangan kerusakan dan mengembalikan fungsi gigi agar dapat digunakan dengan baik. Penambalan juga membantu mencegah makanan masuk ke dalam lubang gigi yang dapat memperparah infeksi (Kidd & Fejerskov, 2016).</p>
+                <p>Sebelum melakukan penambalan, dokter gigi biasanya akan memeriksa kondisi gigi terlebih dahulu. Jika kerusakan masih ringan, maka proses penambalan dapat dilakukan dengan cukup cepat. Namun, apabila kerusakan sudah terlalu dalam, maka pasien mungkin memerlukan perawatan tambahan sebelum gigi dapat ditambal (Kemenkes RI, 2022).</p>
+                <p>Saat ini terdapat beberapa jenis bahan tambalan gigi yang umum digunakan, seperti amalgam, resin komposit, dan glass ionomer. Resin komposit sering dipilih karena warnanya menyerupai warna asli gigi sehingga terlihat lebih alami (Halodoc, 2024).</p>
+                <p>Sebagian masyarakat merasa takut melakukan penambalan gigi karena menganggap prosedur tersebut menyakitkan. Padahal, teknologi kedokteran gigi saat ini sudah berkembang sehingga proses perawatan dapat dilakukan dengan lebih nyaman dan aman (Alodokter, 2024).</p>
+                <p>Setelah gigi ditambal, pasien tetap harus menjaga kebersihan gigi dengan baik agar kerusakan tidak terjadi kembali. Menyikat gigi secara rutin dan mengurangi konsumsi makanan manis sangat penting untuk menjaga hasil perawatan (WHO, 2023).</p>
+                <p>Penambalan gigi menjadi salah satu solusi efektif untuk mempertahankan gigi tetap sehat dan mencegah pencabutan gigi akibat kerusakan yang semakin parah.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">6.3 Perawatan Saluran Akar</h3>
+                <p>Perawatan saluran akar dilakukan apabila kerusakan gigi sudah mencapai bagian saraf atau pulpa gigi. Kondisi ini biasanya menyebabkan rasa sakit yang cukup hebat dan dapat mengganggu aktivitas sehari-hari (Kidd & Fejerskov, 2016).</p>
+                <p>Pada perawatan ini, dokter gigi akan membersihkan jaringan saraf yang terinfeksi dari dalam gigi, kemudian saluran akar dibersihkan dan ditutup menggunakan bahan khusus agar infeksi tidak kembali terjadi (Tarigan, 2013).</p>
+                <p>Perawatan saluran akar bertujuan untuk mempertahankan gigi agar tidak perlu dicabut. Gigi yang masih dapat dipertahankan akan lebih baik dibandingkan kehilangan gigi karena gigi memiliki fungsi penting dalam mengunyah makanan dan menjaga bentuk wajah (WHO, 2023).</p>
+                <p>Banyak orang merasa takut menjalani perawatan saluran akar karena menganggap prosedurnya menyakitkan. Padahal, dengan bantuan anestesi dan teknologi modern, perawatan dapat dilakukan dengan lebih nyaman dibandingkan sebelumnya (Halodoc, 2024).</p>
+                <p>Setelah menjalani perawatan saluran akar, pasien biasanya perlu melakukan pemasangan tambalan atau mahkota gigi agar struktur gigi menjadi lebih kuat. Hal ini penting karena gigi yang sudah mengalami kerusakan berat cenderung lebih rapuh (Kemenkes RI, 2022).</p>
+                <p>Perawatan saluran akar membutuhkan kedisiplinan pasien dalam menjaga kebersihan mulut setelah perawatan selesai. Jika kebersihan gigi tidak dijaga dengan baik, infeksi dapat kembali muncul dan menyebabkan masalah kesehatan yang lebih serius (Sriyono, 2015).</p>
+                <p>Dengan penanganan yang tepat, gigi yang mengalami kerusakan berat masih dapat dipertahankan sehingga pasien tetap dapat menggunakan giginya secara normal.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">6.4 Pencabutan Gigi</h3>
+                <p>Pencabutan gigi dilakukan apabila kondisi gigi sudah rusak terlalu parah dan tidak dapat dipertahankan lagi. Biasanya pencabutan menjadi pilihan terakhir setelah berbagai metode perawatan lain tidak memungkinkan untuk dilakukan (Tarigan, 2013).</p>
+                <p>Kerusakan gigi yang sangat parah dapat menyebabkan infeksi serius dan rasa sakit berkepanjangan. Dalam kondisi tersebut, pencabutan dilakukan untuk mencegah penyebaran infeksi ke jaringan di sekitar gigi (WHO, 2023).</p>
+                <p>Sebelum melakukan pencabutan, dokter gigi akan memeriksa kondisi gigi dan kesehatan pasien secara keseluruhan. Proses pencabutan biasanya dilakukan dengan bantuan anestesi lokal agar pasien tidak merasakan sakit selama prosedur berlangsung (Alodokter, 2024).</p>
+                <p>Setelah pencabutan, pasien perlu menjaga kebersihan mulut dan mengikuti anjuran dokter agar proses penyembuhan berjalan dengan baik. Menghindari makanan terlalu keras atau panas juga penting untuk membantu penyembuhan luka bekas pencabutan (Kemenkes RI, 2022).</p>
+                <p>Kehilangan gigi dapat memengaruhi kemampuan mengunyah makanan dan penampilan seseorang. Oleh karena itu, menjaga kesehatan gigi sangat penting agar pencabutan dapat dihindari sejak awal (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Sebagian masyarakat memilih menunda pengobatan hingga akhirnya gigi harus dicabut. Padahal, pemeriksaan dan perawatan sejak dini dapat membantu mempertahankan gigi asli lebih lama dan mencegah kerusakan yang lebih berat (Sriyono, 2015).</p>
+                <p>Pencabutan gigi menunjukkan bahwa karies yang tidak ditangani dapat memberikan dampak serius terhadap kesehatan dan kualitas hidup seseorang.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">6.5 Pentingnya Edukasi dan Perawatan Rutin</h3>
+                <p>Selain pengobatan, edukasi mengenai kesehatan gigi juga sangat penting dalam mencegah dan menangani karies. Banyak kasus karies terjadi karena kurangnya pengetahuan masyarakat mengenai cara menjaga kesehatan gigi dengan benar (WHO, 2023).</p>
+                <p>Edukasi kesehatan gigi dapat diberikan melalui keluarga, sekolah, maupun media sosial. Anak-anak dan remaja perlu diajarkan pentingnya menyikat gigi, mengurangi makanan manis, dan memeriksakan gigi secara rutin sejak usia dini (Kemenkes RI, 2022).</p>
+                <p>Perawatan rutin ke dokter gigi setiap enam bulan sekali sangat dianjurkan untuk memantau kondisi kesehatan gigi dan mendeteksi kerusakan sejak awal. Pemeriksaan rutin membantu mencegah masalah kecil berkembang menjadi lebih serius (Tarigan, 2013).</p>
+                <p>Saat ini, informasi mengenai kesehatan gigi sangat mudah ditemukan melalui internet dan media sosial. Namun, masyarakat tetap perlu berhati-hati dalam memilih informasi agar tidak mudah percaya pada mitos atau informasi yang tidak benar (Hello Sehat, 2024).</p>
+                <p>Peran keluarga juga sangat penting dalam membentuk kebiasaan menjaga kesehatan gigi. Orang tua perlu memberikan contoh yang baik kepada anak-anak dengan membiasakan pola hidup sehat dan menjaga kebersihan gigi secara rutin (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Dengan edukasi yang baik dan perawatan rutin, masyarakat diharapkan memiliki kesadaran lebih tinggi terhadap pentingnya menjaga kesehatan gigi sehingga angka kasus karies dapat berkurang di masa depan.</p>
+            </section>
+
+            <hr class="border-slate-200 mb-16">
+
+            <!-- BAB 7 -->
+            <section id="bab7" class="mb-16 scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-indigo-100 text-indigo-600 p-2 rounded-lg"><i class="ph ph-users-three text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 7 — Peran Keluarga, Sekolah, dan Masyarakat</h2>
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">7.1 Peran Keluarga dalam Menjaga Kesehatan Gigi</h3>
+                <p>Keluarga memiliki peran yang sangat penting dalam membentuk kebiasaan menjaga kesehatan gigi sejak usia dini. Anak-anak biasanya belajar dari kebiasaan yang dilakukan oleh orang tua dan anggota keluarga lainnya. Oleh karena itu, keluarga menjadi lingkungan pertama yang berpengaruh terhadap pola hidup sehat seseorang (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Orang tua memiliki tanggung jawab untuk mengajarkan cara menyikat gigi yang benar kepada anak. Kebiasaan sederhana seperti menyikat gigi dua kali sehari perlu ditanamkan sejak kecil agar menjadi rutinitas yang terbawa hingga dewasa (Kemenkes RI, 2022).</p>
+                <p>Selain mengajarkan kebiasaan menyikat gigi, keluarga juga berperan dalam mengatur pola makan anak. Konsumsi makanan dan minuman manis yang berlebihan dapat meningkatkan risiko terjadinya karies. Oleh karena itu, orang tua perlu membatasi konsumsi permen, cokelat, soda, dan makanan tinggi gula lainnya (WHO, 2023).</p>
+                <p>Keluarga juga perlu memberikan contoh yang baik dalam menjaga kesehatan gigi. Anak-anak cenderung meniru kebiasaan orang tua. Jika orang tua rutin menjaga kebersihan gigi dan memeriksakan diri ke dokter gigi, maka anak akan lebih mudah menerapkan kebiasaan yang sama (Sriyono, 2015).</p>
+                <p>Selain itu, dukungan keluarga sangat penting ketika seseorang mengalami masalah kesehatan gigi. Banyak anak merasa takut pergi ke dokter gigi sehingga membutuhkan dukungan dan motivasi dari orang tua agar berani menjalani pemeriksaan dan perawatan (Tarigan, 2013).</p>
+                <p>Keluarga yang memiliki kesadaran tinggi terhadap kesehatan gigi akan membantu menciptakan lingkungan yang mendukung pola hidup sehat. Dengan demikian, risiko terjadinya karies dapat dikurangi sejak dini.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">7.2 Peran Sekolah dalam Edukasi Kesehatan Gigi</h3>
+                <p>Sekolah merupakan tempat yang memiliki pengaruh besar dalam membentuk pengetahuan dan kebiasaan siswa, termasuk dalam menjaga kesehatan gigi dan mulut. Edukasi kesehatan gigi di sekolah sangat penting karena sebagian besar anak dan remaja menghabiskan banyak waktu di lingkungan pendidikan (Kemenkes RI, 2022).</p>
+                <p>Melalui kegiatan pembelajaran, guru dapat memberikan pengetahuan mengenai pentingnya menjaga kesehatan gigi, cara menyikat gigi yang benar, serta bahaya konsumsi makanan manis berlebihan. Pengetahuan tersebut dapat membantu siswa memahami pentingnya menjaga kesehatan gigi sejak dini (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Sekolah juga dapat mengadakan program kesehatan seperti pemeriksaan gigi rutin, penyuluhan kesehatan, atau kegiatan sikat gigi bersama. Program-program tersebut bertujuan meningkatkan kesadaran siswa terhadap pentingnya menjaga kesehatan mulut (WHO, 2023).</p>
+                <p>Selain itu, kantin sekolah juga memiliki peran penting dalam mendukung kesehatan gigi siswa. Penyediaan makanan sehat dan pembatasan penjualan makanan tinggi gula dapat membantu mengurangi risiko karies di kalangan pelajar (Sriyono, 2015).</p>
+                <p>Guru dan tenaga pendidik juga dapat menjadi contoh bagi siswa dalam menerapkan pola hidup sehat. Lingkungan sekolah yang mendukung kebersihan dan kesehatan akan membantu siswa membentuk kebiasaan positif dalam kehidupan sehari-hari (Tarigan, 2013).</p>
+                <p>Dengan adanya edukasi kesehatan gigi di sekolah, siswa diharapkan memiliki pengetahuan yang cukup untuk menjaga kesehatan gigi dan menerapkannya dalam kehidupan sehari-hari.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">7.3 Peran Masyarakat dalam Meningkatkan Kesadaran Kesehatan Gigi</h3>
+                <p>Masyarakat memiliki peran penting dalam menciptakan lingkungan yang mendukung kesehatan gigi dan mulut. Kesadaran masyarakat terhadap pentingnya kesehatan gigi dapat membantu mengurangi angka kasus karies di lingkungan sekitar (WHO, 2023).</p>
+                <p>Kegiatan penyuluhan kesehatan yang dilakukan di lingkungan masyarakat dapat meningkatkan pengetahuan masyarakat mengenai penyebab, bahaya, dan cara mencegah karies. Penyuluhan dapat dilakukan melalui posyandu, puskesmas, sekolah, maupun kegiatan sosial lainnya (Kemenkes RI, 2022).</p>
+                <p>Media sosial juga memiliki pengaruh besar dalam menyebarkan informasi kesehatan kepada masyarakat. Saat ini, banyak informasi mengenai kesehatan gigi yang dapat diakses dengan mudah melalui internet. Namun, masyarakat perlu bijak dalam memilih sumber informasi agar tidak mudah percaya pada informasi yang salah (Hello Sehat, 2024).</p>
+                <p>Selain itu, masyarakat dapat mendukung program kesehatan pemerintah dengan ikut menjaga kebersihan lingkungan dan membiasakan pola hidup sehat. Lingkungan yang bersih dan sehat dapat membantu meningkatkan kualitas kesehatan masyarakat secara keseluruhan (Sriyono, 2015).</p>
+                <p>Peran tokoh masyarakat dan tenaga kesehatan juga sangat penting dalam memberikan edukasi mengenai kesehatan gigi. Dukungan dari berbagai pihak dapat membantu meningkatkan kesadaran masyarakat terhadap pentingnya menjaga kesehatan gigi sejak dini (Tarigan, 2013).</p>
+                <p>Dengan kerja sama antara masyarakat, tenaga kesehatan, dan pemerintah, upaya pencegahan karies dapat dilakukan dengan lebih efektif dan berkelanjutan.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">7.4 Peran Pemerintah dalam Program Kesehatan Gigi</h3>
+                <p>Pemerintah memiliki tanggung jawab besar dalam meningkatkan kualitas kesehatan masyarakat, termasuk kesehatan gigi dan mulut. Berbagai program kesehatan telah dilakukan untuk meningkatkan kesadaran masyarakat terhadap pentingnya menjaga kesehatan gigi (Kemenkes RI, 2022).</p>
+                <p>Salah satu upaya pemerintah adalah menyediakan pelayanan kesehatan gigi melalui puskesmas dan rumah sakit. Pelayanan tersebut bertujuan membantu masyarakat mendapatkan pemeriksaan dan pengobatan gigi dengan lebih mudah dan terjangkau (WHO, 2023).</p>
+                <p>Pemerintah juga sering mengadakan kampanye kesehatan gigi melalui media massa, sekolah, dan kegiatan sosial. Kampanye tersebut bertujuan memberikan edukasi mengenai cara menjaga kesehatan gigi dan pentingnya pemeriksaan rutin ke dokter gigi (Sriyono, 2015).</p>
+                <p>Selain itu, program Usaha Kesehatan Gigi Sekolah (UKGS) menjadi salah satu langkah penting dalam meningkatkan kesehatan gigi anak-anak di Indonesia. Program ini bertujuan memberikan edukasi dan pemeriksaan kesehatan gigi kepada siswa di sekolah (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Pemerintah juga berperan dalam meningkatkan jumlah tenaga kesehatan gigi dan memperluas akses pelayanan kesehatan hingga ke daerah terpencil. Hal ini penting agar seluruh masyarakat dapat memperoleh pelayanan kesehatan gigi yang layak (Tarigan, 2013).</p>
+                <p>Dengan adanya dukungan pemerintah, diharapkan kesadaran masyarakat terhadap kesehatan gigi semakin meningkat sehingga angka kasus karies dapat berkurang di masa depan.</p>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">7.5 Kerja Sama untuk Mencegah Karies Gigi</h3>
+                <p>Pencegahan karies gigi tidak dapat dilakukan oleh satu pihak saja. Dibutuhkan kerja sama antara keluarga, sekolah, masyarakat, tenaga kesehatan, dan pemerintah agar upaya pencegahan dapat berjalan dengan baik (WHO, 2023).</p>
+                <p>Keluarga memiliki peran dalam membentuk kebiasaan menjaga kesehatan gigi sejak kecil. Sekolah berperan memberikan edukasi dan membangun kesadaran siswa mengenai pentingnya kesehatan gigi. Masyarakat membantu menciptakan lingkungan yang mendukung pola hidup sehat, sedangkan pemerintah menyediakan fasilitas dan program kesehatan (Kemenkes RI, 2022).</p>
+                <p>Tenaga kesehatan juga memiliki tanggung jawab untuk memberikan pelayanan dan edukasi kepada masyarakat mengenai cara menjaga kesehatan gigi dengan benar. Pemeriksaan rutin dan penyuluhan kesehatan dapat membantu masyarakat memahami pentingnya pencegahan karies sejak dini (Tarigan, 2013).</p>
+                <p>Kerja sama yang baik antar berbagai pihak akan membantu meningkatkan kualitas kesehatan masyarakat secara keseluruhan. Dengan meningkatnya kesadaran dan kebiasaan hidup sehat, angka kasus karies dapat ditekan sehingga masyarakat memiliki kualitas hidup yang lebih baik (Sriyono, 2015).</p>
+                <p>Selain itu, perkembangan teknologi dan media sosial juga dapat dimanfaatkan untuk menyebarkan edukasi kesehatan gigi kepada generasi muda. Informasi yang menarik dan mudah dipahami akan membantu meningkatkan minat masyarakat dalam menjaga kesehatan gigi (Hello Sehat, 2024).</p>
+                <p>Dengan adanya kerja sama yang kuat antara berbagai pihak, upaya pencegahan karies dapat dilakukan secara lebih efektif dan berkelanjutan demi terciptanya masyarakat yang lebih sehat.</p>
+            </section>
+
+            <hr class="border-slate-200 mb-16">
+
+            <!-- BAB 8 -->
+            <section id="bab8" class="scroll-mt-24">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="bg-primary-100 text-primary-700 p-2 rounded-lg"><i class="ph ph-check-circle text-2xl"></i></span>
+                    <h2 class="text-3xl font-serif font-bold text-slate-900">BAB 8 — Penutup</h2>
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-800 mt-8 mb-4">8.1 Kesimpulan</h3>
+                <p>Karies gigi merupakan salah satu masalah kesehatan mulut yang paling sering terjadi di masyarakat. Penyakit ini terjadi akibat kerusakan jaringan keras gigi yang disebabkan oleh aktivitas bakteri di dalam mulut. Bakteri memanfaatkan sisa makanan, terutama yang mengandung gula, kemudian menghasilkan asam yang dapat merusak enamel gigi secara perlahan (Kidd & Fejerskov, 2016).</p>
+                <p>Banyak masyarakat masih menganggap karies sebagai masalah kecil sehingga sering diabaikan. Padahal, karies yang tidak segera ditangani dapat menyebabkan berbagai dampak serius seperti rasa sakit, infeksi, bau mulut, kesulitan makan, hingga kehilangan gigi (Tarigan, 2013).</p>
+                <p>Faktor penyebab karies sangat beragam, mulai dari kebersihan gigi yang kurang terjaga, konsumsi makanan dan minuman manis berlebihan, kebiasaan jarang menyikat gigi, hingga kurangnya kesadaran masyarakat terhadap pentingnya kesehatan mulut (WHO, 2023).</p>
+                <p>Karies juga tidak hanya memengaruhi kesehatan fisik, tetapi dapat berdampak pada rasa percaya diri, aktivitas belajar, pekerjaan, dan kualitas hidup seseorang. Rasa sakit akibat karies dapat mengganggu konsentrasi serta menurunkan produktivitas dalam kehidupan sehari-hari (Sriyono, 2015).</p>
+                <p>Pencegahan karies dapat dilakukan melalui berbagai cara sederhana seperti menyikat gigi secara rutin, menggunakan pasta gigi berfluoride, mengurangi konsumsi makanan manis, menerapkan pola hidup sehat, serta memeriksakan gigi ke dokter secara berkala (Kemenkes RI, 2022).</p>
+                <p>Selain itu, peran keluarga, sekolah, masyarakat, tenaga kesehatan, dan pemerintah sangat penting dalam meningkatkan kesadaran masyarakat terhadap pentingnya menjaga kesehatan gigi. Kerja sama dari berbagai pihak diperlukan agar upaya pencegahan karies dapat berjalan dengan baik dan berkelanjutan (Putri, Herijulianti, & Nurjannah, 2018).</p>
+                <p>Dengan menjaga kesehatan gigi sejak dini, masyarakat dapat mencegah berbagai masalah kesehatan mulut dan meningkatkan kualitas hidup secara keseluruhan. Kesehatan gigi bukan hanya tentang penampilan, tetapi juga merupakan bagian penting dari kesehatan tubuh dan kesejahteraan hidup seseorang.</p>
+
+                <div class="bg-slate-50 border-l-4 border-primary-500 p-6 rounded-r-lg my-8">
+                    <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2"><i class="ph-fill ph-lightbulb text-primary-500"></i> 8.2 Saran</h3>
+                    <ul class="list-disc list-inside space-y-3 text-slate-700">
+                        <li>Masyarakat diharapkan lebih peduli terhadap kesehatan gigi dan mulut dengan membiasakan menyikat gigi minimal dua kali sehari menggunakan pasta gigi yang mengandung fluoride.</li>
+                        <li>Konsumsi makanan dan minuman manis sebaiknya dibatasi agar risiko kerusakan gigi dapat dikurangi. Pola makan sehat sangat penting untuk menjaga kesehatan tubuh dan gigi.</li>
+                        <li>Pemeriksaan gigi secara rutin setiap enam bulan sekali perlu dilakukan agar kerusakan gigi dapat dideteksi dan ditangani sejak dini.</li>
+                        <li>Orang tua diharapkan memberikan contoh dan membimbing anak-anak dalam menjaga kebersihan gigi sejak usia dini agar terbentuk kebiasaan hidup sehat.</li>
+                        <li>Sekolah dan masyarakat perlu meningkatkan edukasi mengenai kesehatan gigi melalui penyuluhan, kegiatan kesehatan, dan kampanye pola hidup sehat.</li>
+                        <li>Pemerintah dan tenaga kesehatan diharapkan terus meningkatkan pelayanan kesehatan gigi serta memperluas akses edukasi kesehatan hingga ke seluruh lapisan masyarakat.</li>
+                    </ul>
+                </div>
+
+                <div class="mt-12 p-8 bg-gradient-to-br from-primary-50 to-white border border-primary-100 rounded-2xl shadow-sm text-center">
+                    <i class="ph-fill ph-quotes text-4xl text-primary-300 mb-4 inline-block"></i>
+                    <h3 class="text-2xl font-serif font-bold text-slate-900 mb-4">8.3 Harapan Penulis</h3>
+                    <p class="text-slate-700 italic max-w-2xl mx-auto mb-4">
+                        "Penulis berharap buku ini dapat memberikan pengetahuan dan meningkatkan kesadaran masyarakat mengenai pentingnya menjaga kesehatan gigi dan mulut. Banyak orang masih menganggap masalah gigi sebagai hal sepele, padahal kesehatan gigi memiliki pengaruh besar terhadap kesehatan tubuh secara keseluruhan."
+                    </p>
+                    <p class="text-slate-700 italic max-w-2xl mx-auto mb-6">
+                        "Melalui buku ini, penulis juga berharap pembaca dapat memahami penyebab, gejala, dampak, serta cara mencegah karies gigi dengan lebih baik. Generasi muda semakin peduli terhadap kesehatan diri sendiri, termasuk kesehatan gigi."
+                    </p>
+                    <p class="font-bold text-primary-700 uppercase tracking-widest text-sm">— Sabian Ahmad</p>
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 pt-16 pb-8 border-t border-slate-800 mt-20 text-center text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center items-center gap-2 mb-6">
+                <i class="ph-fill ph-tooth text-3xl text-primary-500"></i>
+                <span class="font-serif font-bold text-2xl text-white">Sabian Ahmad</span>
+            </div>
+            <p class="max-w-xl mx-auto mb-8 text-sm">
+                Projek Buku Karies Gigi &copy; <span id="year"></span> oleh Sabian Ahmad. Hak cipta dilindungi undang-undang.
+                <br>Website ini dirancang khusus untuk edukasi kesehatan gigi masyarakat Indonesia.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Table of Contents highlight on scroll -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.toc-link');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    // Adjust offset for fixed header
+                    if (scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').includes(current)) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
